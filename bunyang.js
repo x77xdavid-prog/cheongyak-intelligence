@@ -1,7 +1,7 @@
 window.BUNYANG = {
   "total": 494,
   "count": 494,
-  "updated": "2026-12-07 15:51",
+  "updated": "2026-12-08 19:11",
   "items": [
     {
       "지역": "경기",
